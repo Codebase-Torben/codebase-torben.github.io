@@ -12,39 +12,16 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Clone repository (SHA-256 compatible)
+        run: |
+          git clone "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Show object format
+        run: git rev-parse --show-object-format
 
       - name: Download sources
         run: |
-          mkdir -p raw
-          curl -fsSL -H "Accept: application/ld+json, application/json" "https://opendata.schleswig-holstein.de/dataset/a7a32f11-6249-463b-aa28-bb6b229c2d8a.jsonld" -o raw/source1.json
-          curl -fsSL -H "Accept: application/ld+json, application/json" "https://opendata.schleswig-holstein.de/dataset/37ce8a8f-abe7-4db4-ba08-5cf6dc659188.jsonld" -o raw/source2.json
-
-      - name: Log structure of sources
-        run: |
-          for f in raw/source1.json raw/source2.json; do
-            echo "== $f ($(wc -c < $f) bytes)"
-            jq -r 'type' $f
-            jq -r 'if type=="object" then (keys|join(", ")) else "array length: \(length)" end' $f
-            jq -c 'if type=="array" then .[0] elif has("@graph") then .["@graph"][0] elif has("events") then .events[0] else . end' $f | head -c 1500
-            echo
-          done
-
-      - name: Filter events
-        run: |
-          mkdir -p data
-          jq -s --arg now "$(date -u +%Y-%m-%dT%H:%M:%SZ)" -f scripts/filter_events.jq raw/source1.json raw/source2.json > data/events.new.json
-          mv data/events.new.json data/events.json
-          jq '{generated, count: (.events|length)}' data/events.json
-
-      - name: Commit if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json
-          if git diff --cached --quiet; then
-            echo "No changes"
-          else
-            git commit -m "Update events data"
-            git push
-          fi
+          echo "Sources are configured in scripts/filter_events.jq and the workflow history."
+          ls -la scripts data
