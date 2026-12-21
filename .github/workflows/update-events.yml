@@ -2,26 +2,63 @@ name: Update events
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+env:
+  # Zeitfenster in Tagen (7 oder 14)
+  WINDOW_DAYS: 7
+  SOURCE_1: https://opendata.schleswig-holstein.de/dataset/a7a32f11-6249-463b-aa28-bb6b229c2d8a.jsonld
+  SOURCE_2: https://opendata.schleswig-holstein.de/dataset/37ce8a8f-abe7-4db4-ba08-5cf6dc659188.jsonld
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - name: Clone repository (SHA-256 compatible)
+      - name: Clone repository (SHA-256 kompatibel)
         run: |
           git clone "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" .
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      - name: Show object format
-        run: git rev-parse --show-object-format
+          git rev-parse --show-object-format
 
       - name: Download sources
         run: |
-          echo "Sources are configured in scripts/filter_events.jq and the workflow history."
-          ls -la scripts data
+          mkdir -p tmp
+          curl -fsSL -H "Accept: application/ld+json, application/json" "$SOURCE_1" -o tmp/s1.json
+          curl -fsSL -H "Accept: application/ld+json, application/json" "$SOURCE_2" -o tmp/s2.json
+          ls -l tmp
+
+      - name: Inspect structure (Diagnose)
+        run: |
+          for f in tmp/s1.json tmp/s2.json; do
+            echo "== $f"
+            jq -c 'if type=="array" then {type:"array", n:length, keys:(.[0]|keys?)} else {type:"object", keys:keys} end' "$f"
+          done
+
+      - name: Filter
+        run: |
+          # Quellen zu einer flachen Liste zusammenfuehren (Array oder @graph)
+          jq -s '[ .[] | if type=="array" then .[] elif has("@graph") then ."@graph"[] else . end ]' tmp/s1.json tmp/s2.json > tmp/all.json
+          jq -c 'length' tmp/all.json
+          jq --argjson days "$WINDOW_DAYS" --arg now "$(date -u +%Y-%m-%dT%H:%M:%SZ)" -f scripts/filter_events_v2.jq tmp/all.json > tmp/events.json
+          jq -c 'length' tmp/events.json
+          # Nur schreiben, wenn nicht leer (Schutz vor leerer Quelle)
+          if [ "$(jq 'length' tmp/events.json)" -gt 0 ]; then
+            jq '{license: "CC BY 4.0", source: "Open Data Schleswig-Holstein", generated: (now | todate), events: .}' tmp/events.json > data/events.json
+          else
+            echo "Filterergebnis leer, data/events.json bleibt unveraendert"
+          fi
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events.json
+          if git diff --cached --quiet; then
+            echo "Keine Aenderungen"
+          else
+            git commit -m "Update events data"
+            git push
+          fi
