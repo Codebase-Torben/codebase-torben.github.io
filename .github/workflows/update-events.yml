@@ -11,8 +11,9 @@ permissions:
 env:
   # Zeitfenster in Tagen (7 oder 14)
   WINDOW_DAYS: 7
-  SOURCE_1: https://opendata.schleswig-holstein.de/dataset/a7a32f11-6249-463b-aa28-bb6b229c2d8a.jsonld
-  SOURCE_2: https://opendata.schleswig-holstein.de/dataset/37ce8a8f-abe7-4db4-ba08-5cf6dc659188.jsonld
+  # Direkte Downloads (Open Data Schleswig-Holstein, CKAN)
+  EVENTS_URL: https://opendata.schleswig-holstein.de/dataset/a7a32f11-6249-463b-aa28-bb6b229c2d8a/resource/8b906b7d-b269-477c-9451-abb237be660c/download/events.json.gz
+  POI_URL: https://opendata.schleswig-holstein.de/dataset/37ce8a8f-abe7-4db4-ba08-5cf6dc659188/resource/f87bc840-7e98-4976-be49-33048b036e89/download/poi.json.gz
 
 jobs:
   update:
@@ -26,27 +27,46 @@ jobs:
       - name: Download sources
         run: |
           mkdir -p tmp
-          curl -fsSL -H "Accept: application/ld+json, application/json" "$SOURCE_1" -o tmp/s1.json
-          curl -fsSL -H "Accept: application/ld+json, application/json" "$SOURCE_2" -o tmp/s2.json
+          curl -fsSL "$EVENTS_URL" -o tmp/events_raw
+          curl -fsSL "$POI_URL" -o tmp/poi_raw
+          ls -l tmp
+          file tmp/events_raw tmp/poi_raw || true
+
+      - name: Decompress if needed
+        run: |
+          for n in events poi; do
+            if [ "$(head -c 2 tmp/${n}_raw | xxd -p)" = "1f8b" ]; then
+              gunzip -c tmp/${n}_raw > tmp/${n}.json
+            else
+              cp tmp/${n}_raw tmp/${n}.json
+            fi
+          done
           ls -l tmp
 
       - name: Inspect structure (Diagnose)
         run: |
-          for f in tmp/s1.json tmp/s2.json; do
+          for f in tmp/events.json tmp/poi.json; do
             echo "== $f"
             jq -c 'if type=="array" then {type:"array", n:length, keys:(.[0]|keys?)} else {type:"object", keys:keys} end' "$f"
           done
+          echo "== Beispiel-Event (erstes Element, gekuerzt)"
+          jq -c 'if type=="array" then .[0] elif has("@graph") then ."@graph"[0] else . end' tmp/events.json | head -c 3000
+          echo
+          echo "== Region-Werte in Events (Top 20)"
+          jq -r '[ (if type=="array" then .[] elif has("@graph") then ."@graph"[] else . end) | (.region? // .regions? // .regionId? // empty) | tostring ] | group_by(.) | map({v:.[0], n:length}) | sort_by(-.n) | .[0:20][] | "\(.n)\t\(.v)"' tmp/events.json || true
+          echo "== Luebeck-Treffer in POI-Datei (Diagnose fuer Bezeichnungen)"
+          grep -o -i '.\{60\}L.beck.\{60\}' tmp/poi.json | head -n 10 || true
 
       - name: Filter
         run: |
-          # Quellen zu einer flachen Liste zusammenfuehren (Array oder @graph)
-          jq -s '[ .[] | if type=="array" then .[] elif has("@graph") then ."@graph"[] else . end ]' tmp/s1.json tmp/s2.json > tmp/all.json
-          jq -c 'length' tmp/all.json
-          jq --argjson days "$WINDOW_DAYS" --arg now "$(date -u +%Y-%m-%dT%H:%M:%SZ)" -f scripts/filter_events_v2.jq tmp/all.json > tmp/events.json
-          jq -c 'length' tmp/events.json
+          # Quelle zu einer flachen Liste normalisieren (Array oder @graph)
+          jq '[ (if type=="array" then .[] elif has("@graph") then ."@graph"[] else . end) ]' tmp/events.json > tmp/all.json
+          echo "Eingang:"; jq -c 'length' tmp/all.json
+          jq --argjson days "$WINDOW_DAYS" --arg now "$(date -u +%Y-%m-%dT%H:%M:%SZ)" -f scripts/filter_events_v2.jq tmp/all.json > tmp/events_filtered.json
+          echo "Nach Filter:"; jq -c 'length' tmp/events_filtered.json
           # Nur schreiben, wenn nicht leer (Schutz vor leerer Quelle)
-          if [ "$(jq 'length' tmp/events.json)" -gt 0 ]; then
-            jq '{license: "CC BY 4.0", source: "Open Data Schleswig-Holstein", generated: (now | todate), events: .}' tmp/events.json > data/events.json
+          if [ "$(jq 'length' tmp/events_filtered.json)" -gt 0 ]; then
+            jq '{license: "CC BY 4.0", source: "Open Data Schleswig-Holstein", generated: (now | todate), events: .}' tmp/events_filtered.json > data/events.json
           else
             echo "Filterergebnis leer, data/events.json bleibt unveraendert"
           fi
