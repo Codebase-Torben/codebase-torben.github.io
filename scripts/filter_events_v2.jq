@@ -6,6 +6,11 @@ def kultur: [68, 187, 7, 91, 302];
 def kirche: [113, 114, 69, 52];
 def ignoriert: [122, 121];
 def hasany($list): any(.[]; IN($list[]));
+# url: String bleibt; I18n-Objekt -> de, en, sonst erster String-Wert (ohne _-Metafelder); sonst null
+def plainurl:
+  if type == "string" then .
+  elif type == "object" then (.de // .en // ([to_entries[] | select(.key | startswith("_") | not) | .value | select(type == "string")][0] // null))
+  else null end;
 
 ($now | fromdateiso8601) as $t0
 | ($t0 | strftime("%Y-%m-%d")) as $d0
@@ -33,7 +38,7 @@ def hasany($list): any(.[]; IN($list[]));
           city: (.location.geoInfo.city // .geoInfo.city // null)
         },
         categories: [ .categories[]? | select(.id as $i | ignoriert | index($i) | not) | {id: .id, name: .i18nName.de} ],
-        url: (.link // .canonicalUrl // null)
+        url: ((.link // .canonicalUrl // null) | plainurl)
       }
   ]
 | unique_by(.id)

@@ -74,7 +74,7 @@ jobs:
           jq -c 'length' tmp/filtered.json
           # Nur schreiben, wenn nicht leer (Schutz vor leerer Quelle)
           if [ "$(jq 'length' tmp/filtered.json)" -gt 0 ]; then
-            jq '{license: "CC BY 4.0", source: "Open Data Schleswig-Holstein", generated: (now | todate), events: .}' tmp/filtered.json > data/events.json
+            jq '{license: "CC BY", source: "Open Data Schleswig-Holstein", generated: (now | todate), events: .}' tmp/filtered.json > data/events.json
           else
             echo "Filterergebnis leer, data/events.json bleibt unveraendert"
           fi
