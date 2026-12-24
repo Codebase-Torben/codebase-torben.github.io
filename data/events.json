@@ -1,7 +1,7 @@
 {
   "license": "CC BY",
   "source": "Open Data Schleswig-Holstein",
-  "generated": "2026-12-24T10:32:31Z",
+  "generated": "2026-12-24T13:55:58Z",
   "events": [
     {
       "id": 170031,
@@ -39,7 +39,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 170089,
@@ -81,7 +81,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 178307,
@@ -261,7 +261,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 172785,
@@ -875,7 +875,7 @@
           "name": "Ausflüge & Führungen"
         }
       ],
-      "url": "https://landing.churchdesk.com/e/56003613/mein-schickes-event?utm_source=Widget+on+www.st-marien-luebeck.de%2Fkalender&utm_medium=Widgets&utm_campaign=miadi"
+      "url": "https://landing.churchdesk.com/e/56003613/mein-schickes-event"
     },
     {
       "id": 189702,
@@ -1281,7 +1281,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 170049,
@@ -1311,7 +1311,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 170051,
@@ -1341,7 +1341,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 192277,
@@ -1469,7 +1469,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 155701,
@@ -1939,7 +1939,7 @@
           "name": "Ausflüge & Führungen"
         }
       ],
-      "url": "https://landing.churchdesk.com/e/42120040/mein-schickes-event?utm_source=Widget+on+www.st-marien-luebeck.de%2Fkalender&utm_medium=Widgets&utm_campaign=miadi"
+      "url": "https://landing.churchdesk.com/e/42120040/mein-schickes-event"
     },
     {
       "id": 210085,
@@ -2519,7 +2519,7 @@
           "name": "Sport"
         }
       ],
-      "url": null
+      "url": "https://www.hansaballett-luebeck.de/"
     },
     {
       "id": 155171,
@@ -2849,7 +2849,7 @@
           "name": "sonstige Feste & Märkte"
         }
       ],
-      "url": null
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
     },
     {
       "id": 216777,
@@ -3111,7 +3111,7 @@
           "name": "Konzert"
         }
       ],
-      "url": "https://landing.churchdesk.com/e/42501190/mein-schickes-event?utm_source=Widget+on+www.st-marien-luebeck.de%2Fkalender&utm_medium=Widgets&utm_campaign=miadi"
+      "url": "https://landing.churchdesk.com/e/42501190/mein-schickes-event"
     },
     {
       "id": 199558,
