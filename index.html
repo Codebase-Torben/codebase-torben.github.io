@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>codebase-torben</title>
+<style>
+  :root { --bg:#33435c; --win:#2b3035; --cyan:#56b0bd; --blue:#5e88b0; --orange:#e09145; --purple:#b08bbb; --text:#e8e4de; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { min-height:100vh; padding:48px 20px; color:var(--text); font:16px/1.7 ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;
+         background:var(--bg) repeating-conic-gradient(#0000 0 25%, #1e293b 0 50%) 0 0/64px 64px; }
+  main { max-width:760px; margin:auto; }
+  .window { background:var(--win); border:3px solid var(--cyan); padding:24px; margin-bottom:48px;
+            box-shadow:10px -10px 0 -3px var(--win), 10px -10px 0 0 var(--blue); }
+  .bar { width:56px; height:8px; margin-bottom:20px; background:var(--text); box-shadow:68px 0 var(--orange); }
+  h1 { font-size:clamp(1.4rem,6vw,2.4rem); margin-bottom:16px; }
+  .k { color:var(--cyan); } .r { color:var(--purple); } .s { color:var(--orange); }
+  .cursor { color:var(--orange); animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0; } }
+  pre { white-space:pre-wrap; }
+  h2 { font-size:1.1rem; margin-bottom:24px; }
+  .grid { display:grid; gap:24px; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); }
+  .card { display:block; background:var(--win); border:2px solid var(--blue); padding:18px; color:var(--text); text-decoration:none; }
+  .card h3 { color:var(--orange); }
+  a.card:hover, a.card:focus-visible { border-color:var(--cyan); transform:translateY(-4px); }
+  footer { margin-top:48px; text-align:center; }
+  footer a { color:var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h1>+</h1>
+  </section>
+
+  <section class="window">
+    <div class="bar"></div>
+    <h1>> codebase-torben<span class="cursor">_</span></h1>
+<pre><span class="k">function</span> <span class="s">build</span>() {
+  <span class="k">const</span> repo=[<span class="s">"nixos"</span>, <span class="s">"Lübeck Dashboard"</span>, ++];
+  <span class="r">return</span> repo.map(<span class="k">create</span>);
+}</pre>
+  </section>
+
+  <h2>$ ls ~/projekte</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/Codebase-Torben/nixos">
+      <h3>nixos/</h3><p>NixOS Luna (pubilc)</p>
+    </a>
+    <div class="card">
+      <h3>HLDashboard/</h3><p>Live-Dashboard für Lübeck: Wetter, Pegel, Events und mehr. App für iOS.</p>
+    </div>
+    <a class="card" href="https://codebase-torben.github.io/Datenschutz/HLDashboard.html">
+      <h3>datenschutz/</h3><p>Datenschutzinfos zum HLDashboard.</p>
+    </a>
+  </div>
+
+  <footer><a href="https://github.com/codebase-torben">{github.com/codebase-torben}</a></footer>
+
+	</br>
+	
+</main>
+</body>
+</html>
