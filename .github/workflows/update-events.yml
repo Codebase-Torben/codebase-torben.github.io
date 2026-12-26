@@ -2,7 +2,7 @@ name: Update events
 
 on:
   schedule:
-    - cron: '13 5 * * *'
+    - cron: '57 4 * * *'
   workflow_dispatch:
 
 permissions:
