@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '47 5 * * *'
       timezone: "Europe/Berlin"
+      
 permissions:
   contents: write
 
@@ -57,7 +58,7 @@ jobs:
         run: |
           jq '[ if type=="array" then .[] elif has("@graph") then ."@graph"[] else . end ]' tmp/events.json > tmp/all.json
           jq -c 'length' tmp/all.json
-          jq --argjson days "$WINDOW_DAYS" --arg now "$(date -u +%Y-%m-%dT%H:%M:%SZ)" -f scripts/filter_events_v2.jq tmp/all.json > tmp/filtered.json
+          jq --argjson days "$WINDOW_DAYS" --arg now "$(date -u +%Y-%m-%dT%H:%M:%SZ)" -f scripts/filter_events_hl.jq tmp/all.json > tmp/filtered.json
           jq -c 'length' tmp/filtered.json
           # Nur schreiben, wenn nicht leer (Schutz vor leerer Quelle)
           if [ "$(jq 'length' tmp/filtered.json)" -gt 0 ]; then
