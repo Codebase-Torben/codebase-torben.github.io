@@ -2,9 +2,8 @@ name: Update events
 
 on:
   schedule:
-    - cron: '57 4 * * *'
-  workflow_dispatch:
-
+    - cron: '47 5 * * *'
+      timezone: "Europe/Berlin"
 permissions:
   contents: write
 
