@@ -4,7 +4,8 @@ on:
   schedule:
     - cron: '47 5 * * *'
       timezone: "Europe/Berlin"
-      
+  workflow_dispatch:
+
 permissions:
   contents: write
 
