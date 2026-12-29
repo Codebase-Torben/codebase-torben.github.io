@@ -2,7 +2,7 @@ name: Update events
 
 on:
   schedule:
-    - cron: '47 5 * * *'
+    - cron: '47 23 * * *'
       timezone: "Europe/Berlin"
   workflow_dispatch:
 
@@ -11,7 +11,7 @@ permissions:
 
 env:
   # Zeitfenster in Tagen
-  WINDOW_DAYS: 5
+  WINDOW_DAYS: 7
   # DCAT-Katalogeintrag. Die echte Download-URL steht darin unter dcat:accessURL
   # und aendert sich bei jeder Aktualisierung der Datei.
   CATALOG_EVENTS: https://opendata.schleswig-holstein.de/dataset/a7a32f11-6249-463b-aa28-bb6b229c2d8a.jsonld
