@@ -1,23 +1,49 @@
 {
   "license": "CC BY",
   "source": "Open Data Schleswig-Holstein",
-  "generated": "2026-12-27T13:27:33Z",
+  "generated": "2026-12-29T08:30:26Z",
   "events": [
+    {
+      "id": 170089,
+      "title": "Wochenmarkt Am Brink",
+      "description": "Ihr Einkaufserlebnis unter freiem Himmel. \n\nÖffnungszeiten Wochenmarkt Am Brink: dienstags 7.30-13.00 Uhr, donnerstags 7.30-13.00 Uhr und samstags 7.00-13.00 Uhr\n\nMehr Infos: https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html\n",
+      "start": "2026-12-29T07:30:00",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "07:30:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "07:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Am Brink",
+        "zip": "23564",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 116,
+          "name": "Feste & Märkte"
+        },
+        {
+          "id": 170,
+          "name": "sonstige Feste & Märkte"
+        }
+      ],
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
+    },
     {
       "id": 178307,
       "title": "Lübeck Day Pass Plus",
       "description": "Lübeck Day Pass Plus",
-      "start": "2026-12-27T09:00:00",
+      "start": "2026-12-29T09:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "09:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "09:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "09:00:00"
@@ -46,176 +72,12 @@
       "url": null
     },
     {
-      "id": 192277,
-      "title": "Alpaka Wanderungen am Dummersdorfer Ufer",
-      "description": "Mit den Alpakas raus in die Natur! • freitags, samstags und sonntags • naturnah-hof.de",
-      "start": "2026-12-27T09:00:00",
-      "end": "2027-01-01",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "09:00:00"
-        },
-        {
-          "date": "2027-01-01",
-          "startTime": "09:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Resebergweg",
-        "zip": "23569",
-        "city": "Kücknitz bei Travemünde"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": "https://www.naturnah-hof.de/"
-    },
-    {
-      "id": 172785,
-      "title": "Über den Dächern Lübecks.",
-      "description": "Über den Dächern Lübecks.",
-      "start": "2026-12-27T10:00:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "10:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Petrikirchhof",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 196273,
-      "title": "Figurentheater - Spiel des Lebens",
-      "description": "Was bedeutet Figurentheater eigentlich? Wo beginnt es und wo endet es? Die Kunst des Figurentheaters entspringt der menschlichen Lust, Objekten Leben einzuhauchen. ",
-      "start": "2026-12-27T10:00:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "10:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Kolk",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 316,
-          "name": "Kurse, Workshops & Vorträge"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 219624,
-      "title": "Helme Heine - Es war einmal ...",
-      "description": "Helme Heine - Es war einmal ...",
-      "start": "2026-12-27T10:00:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "10:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Glockengießerstraße",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 7,
-          "name": "Kunst & Kultur"
-        },
-        {
-          "id": 302,
-          "name": "Ausstellung"
-        }
-      ],
-      "url": null
-    },
-    {
       "id": 227050,
       "title": "Kristallmagie",
       "description": "Verborgener Zauber dunkler Turmaline",
-      "start": "2026-12-27T10:00:00",
+      "start": "2026-12-29T09:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "10:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "09:00:00"
@@ -248,16 +110,160 @@
       "url": null
     },
     {
-      "id": 227056,
-      "title": "Dimensionen der Freiheit. ",
-      "description": "Carl-Henning Pedersen und Else Alfelt",
-      "start": "2026-12-27T10:00:00",
+      "id": 172785,
+      "title": "Über den Dächern Lübecks.",
+      "description": "Über den Dächern Lübecks.",
+      "start": "2026-12-29T10:00:00",
       "end": "2026-12-31",
       "dates": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-29",
           "startTime": "10:00:00"
         },
+        {
+          "date": "2026-12-30",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "10:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Petrikirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 189537,
+      "title": "Weihnachts-Märchenwald ",
+      "description": "Der Besuch des Märchenwaldes am Fuße der Marienkirche ist ein lieb gewonnenes Ritual in der Vorweihnachtszeit. Die handgefertigten Figuren werden hier bereits seit einem halben Jahrhundert gezeigt! • 23.11.-30.12.2026 • luebeck-weihnachtsmarkt.de",
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "10:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": null,
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 116,
+          "name": "Feste & Märkte"
+        },
+        {
+          "id": 24,
+          "name": "Weihnachtsmarkt"
+        }
+      ],
+      "url": "https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte/"
+    },
+    {
+      "id": 196273,
+      "title": "Figurentheater - Spiel des Lebens",
+      "description": "Was bedeutet Figurentheater eigentlich? Wo beginnt es und wo endet es? Die Kunst des Figurentheaters entspringt der menschlichen Lust, Objekten Leben einzuhauchen. ",
+      "start": "2026-12-29T10:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "10:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Kolk",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 219624,
+      "title": "Helme Heine - Es war einmal ...",
+      "description": "Helme Heine - Es war einmal ...",
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "10:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Glockengießerstraße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 302,
+          "name": "Ausstellung"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 227056,
+      "title": "Dimensionen der Freiheit. ",
+      "description": "Carl-Henning Pedersen und Else Alfelt",
+      "start": "2026-12-29T10:00:00",
+      "end": "2026-12-31",
+      "dates": [
         {
           "date": "2026-12-29",
           "startTime": "10:00:00"
@@ -293,13 +299,9 @@
       "id": 227059,
       "title": "Die Danziger Paramente im Dialog",
       "description": "Die Danziger Paramente im Dialog",
-      "start": "2026-12-27T10:00:00",
+      "start": "2026-12-29T10:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "10:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "10:00:00"
@@ -335,13 +337,9 @@
       "id": 227062,
       "title": "Wiederbegegnungen im Behnhaus",
       "description": "Von Caspar David Friedrich bis Edvard Munch",
-      "start": "2026-12-27T10:00:00",
+      "start": "2026-12-29T10:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "10:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "10:00:00"
@@ -377,13 +375,9 @@
       "id": 227752,
       "title": "Benedikte Bjerre. The Birds ",
       "description": "Benedikte Bjerre. The Birds ",
-      "start": "2026-12-27T10:00:00",
+      "start": "2026-12-29T10:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "10:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "10:00:00"
@@ -419,17 +413,9 @@
       "id": 155701,
       "title": " Stadtführung Lübeck - Der Klassiker | 11 Uhr ",
       "description": "Diese Tour führt Sie entlang der bekanntesten Sehenswürdigkeiten der Lübecker Altstadt • luebeck-tourismus.de  ",
-      "start": "2026-12-27T11:00:00",
-      "end": "2026-12-31",
+      "start": "2026-12-29T11:00:00",
+      "end": "2027-01-03",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "11:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "11:00:00"
@@ -445,6 +431,14 @@
         {
           "date": "2026-12-31",
           "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "11:00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "11:00:00"
         }
       ],
       "location": {
@@ -462,100 +456,12 @@
       "url": null
     },
     {
-      "id": 189537,
-      "title": "Weihnachts-Märchenwald ",
-      "description": "Der Besuch des Märchenwaldes am Fuße der Marienkirche ist ein lieb gewonnenes Ritual in der Vorweihnachtszeit. Die handgefertigten Figuren werden hier bereits seit einem halben Jahrhundert gezeigt! • 23.11.-30.12.2026 • luebeck-weihnachtsmarkt.de",
-      "start": "2026-12-27T11:00:00",
-      "end": "2026-12-30",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "10:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": null,
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 116,
-          "name": "Feste & Märkte"
-        },
-        {
-          "id": 24,
-          "name": "Weihnachtsmarkt"
-        }
-      ],
-      "url": "https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte/"
-    },
-    {
-      "id": 189667,
-      "title": "HAFENGLÜHEN",
-      "description": "Weihnachtliches und Kultur am Wasser genießen. • 23.11.-29.12.2026 • luebeck-weihnachtsmarkt.de",
-      "start": "2026-12-27T11:00:00",
-      "end": "2026-12-29",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "15:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "15:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Willy-Brandt-Allee",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 116,
-          "name": "Feste & Märkte"
-        },
-        {
-          "id": 24,
-          "name": "Weihnachtsmarkt"
-        }
-      ],
-      "url": "https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte/hafengluehen"
-    },
-    {
       "id": 189694,
       "title": "WICHTELWUNDERLAND",
       "description": "Weihnachtlicher Familientipp! • 23.11.-29.12.2026 • luebeck-weihnachtsmarkt.de",
-      "start": "2026-12-27T11:00:00",
+      "start": "2026-12-29T11:00:00",
       "end": "2026-12-29",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "11:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "11:00:00"
@@ -583,17 +489,9 @@
       "id": 189695,
       "title": "LÜBECKER WEIHNACHSTMARKT",
       "description": "Folge dem Lichterglanz und tauche ein in die weihnachtliche Winterstimmung rund um das historische Lübecker Rathaus. • 23.11.-30.12.2026 • luebeck-weihnachtsmarkt.de",
-      "start": "2026-12-27T11:00:00",
+      "start": "2026-12-29T11:00:00",
       "end": "2026-12-30",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "11:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "11:00:00"
@@ -625,17 +523,9 @@
       "id": 189697,
       "title": "MARITIMER WEIHNACHTSMARKT",
       "description": "Nicht nur für Seebären! Die liebevoll dekorierte Hafenatmosphäre im alten Seefahrerviertel lässt dich vergangene Zeiten neu entdecken. • 23.11.-29.12.2026 • luebeck-weihnachtsmarkt.de",
-      "start": "2026-12-27T11:00:00",
+      "start": "2026-12-29T11:00:00",
       "end": "2026-12-29",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "11:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "11:00:00"
@@ -660,14 +550,14 @@
       "url": "https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte"
     },
     {
-      "id": 216705,
+      "id": 216771,
       "title": "Von Caspar David Friedrich bis Edvard Munch",
       "description": "Öffentliche Führung im Museum Behnhaus",
-      "start": "2026-12-27T11:00:00",
-      "end": "2026-12-27",
+      "start": "2026-12-29T11:00:00",
+      "end": "2026-12-29",
       "dates": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-29",
           "startTime": "11:00:00"
         }
       ],
@@ -689,17 +579,9 @@
       "id": 219642,
       "title": "Family Affairs",
       "description": "125 Jahre \"Buddenbrooks\"",
-      "start": "2026-12-27T11:00:00",
+      "start": "2026-12-29T11:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "11:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "11:00:00"
@@ -735,17 +617,9 @@
       "id": 222903,
       "title": "Lübecker Sternenwald",
       "description": "Der Wald der 1.000 Sterne! Winterzauber und Tannenduft zum Ausruhen und Genießen unter dem leuchtenden Sternenbaum. • 23.11.-30.12.2026 • luebeck-weihnachtsmarkt.de",
-      "start": "2026-12-27T11:00:00",
+      "start": "2026-12-29T11:00:00",
       "end": "2026-12-30",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "11:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "11:00:00"
@@ -774,324 +648,12 @@
       "url": "https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte"
     },
     {
-      "id": 222828,
-      "title": "Der Waffeldampfer- Lübecks süße Auszeit auf der Wakenitz",
-      "description": "Lübecks süße Auszeit auf der Wakenitz",
-      "start": "2026-12-27T11:30:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "11:30:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "16:15:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Falkenstraße",
-        "zip": "23564",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 310,
-          "name": "Kulinarik"
-        },
-        {
-          "id": 7,
-          "name": "Kunst & Kultur"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 164913,
-      "title": "Stadtführung: Gänge und Höfe im Domviertel",
-      "description": "In den zahlreichen liebevoll restaurierten Gängen können wir das Leben der vergangenen Jahrhunderte wieder erleben.",
-      "start": "2026-12-27T13:30:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "13:30:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "13:30:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "13:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Markt",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 189702,
-      "title": "2. Rockin' Roncalli Weihnachtscircus in Lübeck",
-      "description": "Nach dem erfolgreichen Auftakt kehrt der Rockin' Roncalli Weihnachtscircus nach Lübeck zurück! • 10.12.2026-03.01.2027 • roncalli.de",
-      "start": "2026-12-27T14:00:00",
-      "end": "2027-01-01",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2027-01-01",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Holstentorplatz",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 195,
-          "name": "Zirkus"
-        },
-        {
-          "id": 7,
-          "name": "Kunst & Kultur"
-        }
-      ],
-      "url": "https://www.roncalli.de/spielorte/weihnachtscircus-luebeck/"
-    },
-    {
-      "id": 202792,
-      "title": "ABGESAGT! Was ist Freundschaft?",
-      "description": "Philosophieren mit Kindern",
-      "start": "2026-12-27T14:00:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Glockengießerstraße",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 316,
-          "name": "Kurse, Workshops & Vorträge"
-        }
-      ],
-      "url": "https://grass-haus.de/programm"
-    },
-    {
-      "id": 205687,
-      "title": "Das Holstentor, Lübeck und die Welt - Macht durch Handel",
-      "description": "Öffentliche Führung",
-      "start": "2026-12-27T14:00:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Holstentorplatz",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 316,
-          "name": "Kurse, Workshops & Vorträge"
-        }
-      ],
-      "url": "https://museum-holstentor.de/programm"
-    },
-    {
-      "id": 227041,
-      "title": "Rundfahrt mit der Bimmelbahn",
-      "description": "Eine Fahrt durch Lübecks Lichterglanz",
-      "start": "2026-12-27T14:00:00",
-      "end": "2026-12-30",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "14:45:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "15:45:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "16:30:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "17:15:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "18:00:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "18:45:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "14:45:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "15:45:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "16:30:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "17:15:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "18:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "18:45:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "14:45:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "15:45:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "16:30:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "17:15:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "18:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "18:45:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "14:45:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "15:45:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "16:30:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "17:15:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "18:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "18:45:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "",
-        "zip": "23560",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": null
-    },
-    {
       "id": 167427,
       "title": "Running City Tours - Joggen & Sightseeing verbinden",
       "description": "Die sportliche Stadtführung - Lauftouren mit lokalem Guide",
-      "start": "2026-12-27T15:00:00",
+      "start": "2026-12-29T13:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "15:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "13:00:00"
@@ -1136,20 +698,272 @@
       "url": null
     },
     {
-      "id": 209079,
-      "title": "Ein Schaf fürs Leben / KOBALT Figurentheater Lübeck",
-      "description": "von Maritgen Matter\nAufführungsrechte beim Bühnenverlag Weitendorf,Hamburg\nIn einer kalten Nacht stapft ein hungriger Wolf durch den Wald. Auf einem Bauernhof trifft er ein Schaf. Das Schaf an Ort und Stelle aufzufressen, würde zu viel Aufsehen erregen.",
-      "start": "2026-12-27T15:00:00",
+      "id": 192292,
+      "title": "Stadtführung: Gänge und Höfe im Seefahrerviertel",
+      "description": "Bummeln Sie mit uns durch die lieblichen Gassen und Höfe und entdecken Sie die versteckten Winkel des Seefahrerviertels.",
+      "start": "2026-12-29T13:30:00",
       "end": "2026-12-29",
       "dates": [
         {
-          "date": "2026-12-27",
-          "startTime": "15:00:00"
+          "date": "2026-12-29",
+          "startTime": "13:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Markt",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 155171,
+      "title": "Höfe und Gänge Tour: Versteckte Winkel der Altstadt",
+      "description": "Erleben Sie Lübeck von seiner idyllischen Seite und besuchen Sie mit uns die schmalen Gänge und malerischen Höfe, die ruhige Oasen mitten in der Altstadt bilden.",
+      "start": "2026-12-29T14:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "14:00:00"
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-30",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-02",
           "startTime": "16:00:00"
         },
+        {
+          "date": "2027-01-03",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Burgtorbrücke",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": "https://k3.de/luebeck/stadtfuehrungen"
+    },
+    {
+      "id": 189702,
+      "title": "2. Rockin' Roncalli Weihnachtscircus in Lübeck",
+      "description": "Nach dem erfolgreichen Auftakt kehrt der Rockin' Roncalli Weihnachtscircus nach Lübeck zurück! • 10.12.2026-03.01.2027 • roncalli.de",
+      "start": "2026-12-29T14:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Holstentorplatz",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 195,
+          "name": "Zirkus"
+        },
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        }
+      ],
+      "url": "https://www.roncalli.de/spielorte/weihnachtscircus-luebeck/"
+    },
+    {
+      "id": 216774,
+      "title": "Das Holstentor, Lübeck und die Welt - Macht durch Handel",
+      "description": "Öffentliche Führung",
+      "start": "2026-12-29T14:00:00",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Holstentorplatz",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://museum-holstentor.de/programm"
+    },
+    {
+      "id": 227041,
+      "title": "Rundfahrt mit der Bimmelbahn",
+      "description": "Eine Fahrt durch Lübecks Lichterglanz",
+      "start": "2026-12-29T14:00:00",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "14:45:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "15:45:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "16:30:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "17:15:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "18:00:00"
+        },
+        {
+          "date": "2026-12-29",
+          "startTime": "18:45:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "14:45:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "15:45:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "16:30:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "17:15:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "18:00:00"
+        },
+        {
+          "date": "2026-12-30",
+          "startTime": "18:45:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "",
+        "zip": "23560",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 189667,
+      "title": "HAFENGLÜHEN",
+      "description": "Weihnachtliches und Kultur am Wasser genießen. • 23.11.-29.12.2026 • luebeck-weihnachtsmarkt.de",
+      "start": "2026-12-29T15:00:00",
+      "end": "2026-12-29",
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "startTime": "15:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Willy-Brandt-Allee",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 116,
+          "name": "Feste & Märkte"
+        },
+        {
+          "id": 24,
+          "name": "Weihnachtsmarkt"
+        }
+      ],
+      "url": "https://www.luebeck-tourismus.de/kultur/weihnachtsstadt-des-nordens/weihnachtsmaerkte/hafengluehen"
+    },
+    {
+      "id": 209079,
+      "title": "Ein Schaf fürs Leben / KOBALT Figurentheater Lübeck",
+      "description": "von Maritgen Matter\nAufführungsrechte beim Bühnenverlag Weitendorf,Hamburg\nIn einer kalten Nacht stapft ein hungriger Wolf durch den Wald. Auf einem Bauernhof trifft er ein Schaf. Das Schaf an Ort und Stelle aufzufressen, würde zu viel Aufsehen erregen.",
+      "start": "2026-12-29T16:00:00",
+      "end": "2026-12-29",
+      "dates": [
         {
           "date": "2026-12-29",
           "startTime": "16:00:00"
@@ -1174,84 +988,12 @@
       "url": null
     },
     {
-      "id": 216708,
-      "title": "Sonntagsdialoge in der Kunsthalle ",
-      "description": "Sonntagsdialoge in der Kunsthalle ",
-      "start": "2026-12-27T15:00:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "15:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "St. Annen-Straße",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 316,
-          "name": "Kurse, Workshops & Vorträge"
-        }
-      ],
-      "url": "https://kunsthalle-st-annen.de/programm"
-    },
-    {
-      "id": 207633,
-      "title": "Michel aus Lönneberga - Wintergeschichten",
-      "description": "Michel aus Lönneberga - Wintergeschichten",
-      "start": "2026-12-27T15:30:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "15:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "An der Untertrave",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 7,
-          "name": "Kunst & Kultur"
-        },
-        {
-          "id": 91,
-          "name": "Theater"
-        }
-      ],
-      "url": null
-    },
-    {
       "id": 210602,
       "title": "Winterspeck",
       "description": "Winterspeck",
-      "start": "2026-12-27T16:00:00",
+      "start": "2026-12-29T16:00:00",
       "end": "2026-12-31",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "16:00:00"
-        },
-        {
-          "date": "2026-12-27",
-          "startTime": "19:30:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "16:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "19:30:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "16:00:00"
@@ -1292,50 +1034,12 @@
       "url": null
     },
     {
-      "id": 226762,
-      "title": "Nachtwächterrunde durchs Seefahrerviertel",
-      "description": "Eine stimmungsvolle Nachtwächterführung in abendlicher Atmosphäre durch die Gänge des \nSeefahrerviertels in Lübeck.",
-      "start": "2026-12-27T17:00:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "17:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Jakobikirchhof (am Koberg)",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        },
-        {
-          "id": 125,
-          "name": "(Stadt)führung"
-        }
-      ],
-      "url": "http://www.luebeck-erleben.de/termine.php"
-    },
-    {
       "id": 192291,
       "title": "Historische Weihnachtsführung",
       "description": "Alle Jahre wieder nehmen wir Sie mit auf eine Zeitreise durch die Weihnachtsstadt des Nordens! ",
-      "start": "2026-12-27T18:00:00",
+      "start": "2026-12-29T18:00:00",
       "end": "2026-12-29",
       "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "18:00:00"
-        },
-        {
-          "date": "2026-12-28",
-          "startTime": "18:00:00"
-        },
         {
           "date": "2026-12-29",
           "startTime": "18:00:00"
@@ -1354,426 +1058,6 @@
         }
       ],
       "url": null
-    },
-    {
-      "id": 209272,
-      "title": "Schwanensee",
-      "description": "Tanztheater nach der Ballettmusik von Peter Tschaikowsky",
-      "start": "2026-12-27T18:00:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "18:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Beckergrube",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 7,
-          "name": "Kunst & Kultur"
-        },
-        {
-          "id": 96,
-          "name": "Oper & Operette"
-        }
-      ],
-      "url": "https://theaterluebeck.eventim-inhouse.de/webshop/webticket/shop?event=9961"
-    },
-    {
-      "id": 232777,
-      "title": "Weihnachtsoratorium von Johann Sebastian Bach",
-      "description": "Bachs Weihnachtsoratorium gesungen vom Nordelbische Knabenchor ",
-      "start": "2026-12-27T18:00:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "18:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Gustav-Adolf-Straße",
-        "zip": "23568",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 68,
-          "name": "Konzert"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 209287,
-      "title": "Come As You Are",
-      "description": "A Tribute to Nirvana von Knut Winkmann",
-      "start": "2026-12-27T18:30:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "18:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Beckergrube",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 7,
-          "name": "Kunst & Kultur"
-        },
-        {
-          "id": 91,
-          "name": "Theater"
-        }
-      ],
-      "url": "https://theaterluebeck.eventim-inhouse.de/webshop/webticket/shop?event=9861"
-    },
-    {
-      "id": 225178,
-      "title": "Hansa Ballett Debüt",
-      "description": "Das Hansa Ballett Lübeck lädt euch ein, an einem Abend mit zwei verschiedenen Stücken, inmitten von eindrucksvollen Choreografien und beeindruckenden Kostümen in die Ballettwelt einzutauchen.",
-      "start": "2026-12-27T19:00:00",
-      "end": "2026-12-27",
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "startTime": "19:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Königstraße",
-        "zip": "23552",
-        "city": "Lübeck "
-      },
-      "categories": [
-        {
-          "id": 215,
-          "name": "Tanzen"
-        },
-        {
-          "id": 13,
-          "name": "Sport"
-        }
-      ],
-      "url": "https://www.hansaballett-luebeck.de/"
-    },
-    {
-      "id": 170031,
-      "title": "Wochenmarkt Meesenplatz",
-      "description": "Ihr Einkaufserlebnis unter freiem Himmel.\n \nÖffnungszeiten Wochenmarkt Meesenplatz: montags 07.30-13.00 Uhr und donnerstags 07.30-13.00 Uhr\n\n\nMehr Infos unter: https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html\n",
-      "start": "2026-12-28T07:30:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "startTime": "07:30:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "07:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Meesenplatz / Meesenring",
-        "zip": "23566",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 116,
-          "name": "Feste & Märkte"
-        },
-        {
-          "id": 170,
-          "name": "sonstige Feste & Märkte"
-        }
-      ],
-      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
-    },
-    {
-      "id": 170029,
-      "title": "Wochenmarkt Rathausmarkt",
-      "description": "Ihr Einkaufserlebnis unter freiem Himmel.\n \nÖffnungszeiten Wochenmarkt Rathausmarkt: montags 10.00-19.00 Uhr und donnerstags 10.00-19.00 Uhr\n\nMehr Infos unter: https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html\n",
-      "start": "2026-12-28T10:00:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "startTime": "10:00:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "10:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Markt",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 116,
-          "name": "Feste & Märkte"
-        },
-        {
-          "id": 170,
-          "name": "sonstige Feste & Märkte"
-        }
-      ],
-      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
-    },
-    {
-      "id": 155171,
-      "title": "Höfe und Gänge Tour: Versteckte Winkel der Altstadt",
-      "description": "Erleben Sie Lübeck von seiner idyllischen Seite und besuchen Sie mit uns die schmalen Gänge und malerischen Höfe, die ruhige Oasen mitten in der Altstadt bilden.",
-      "start": "2026-12-28T14:00:00",
-      "end": "2027-01-01",
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-29",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2027-01-01",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Burgtorbrücke",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": "https://k3.de/luebeck/stadtfuehrungen"
-    },
-    {
-      "id": 216768,
-      "title": "Buddenbrooks-Spaziergang",
-      "description": "Eine literarische Entdeckungsreise durch Lübeck",
-      "start": "2026-12-28T14:00:00",
-      "end": "2026-12-28",
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Markt",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 316,
-          "name": "Kurse, Workshops & Vorträge"
-        }
-      ],
-      "url": "https://buddenbrookhaus.de/programm"
-    },
-    {
-      "id": 207063,
-      "title": "Paul Potts - Magic of Christmas",
-      "description": "Paul Potts - Magic of Christmas",
-      "start": "2026-12-28T19:30:00",
-      "end": "2026-12-28",
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "startTime": "19:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Kronsforder Allee",
-        "zip": "23560",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 68,
-          "name": "Konzert"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 164906,
-      "title": "Lubeca Mystica - Düstere Themenführung",
-      "description": "Entdecken Sie Lübeck bei Nacht und lernen Sie unheimliche Geschichten jenseits von Hanse, Buddenbrooks und den 7 Türmen kennen.",
-      "start": "2026-12-28T20:30:00",
-      "end": "2026-12-30",
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "startTime": "20:30:00"
-        },
-        {
-          "date": "2026-12-30",
-          "startTime": "20:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Domkirchhof",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 170089,
-      "title": "Wochenmarkt Am Brink",
-      "description": "Ihr Einkaufserlebnis unter freiem Himmel. \n\nÖffnungszeiten Wochenmarkt Am Brink: dienstags 7.30-13.00 Uhr, donnerstags 7.30-13.00 Uhr und samstags 7.00-13.00 Uhr\n\nMehr Infos: https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html\n",
-      "start": "2026-12-29T07:30:00",
-      "end": "2026-12-31",
-      "dates": [
-        {
-          "date": "2026-12-29",
-          "startTime": "07:30:00"
-        },
-        {
-          "date": "2026-12-31",
-          "startTime": "07:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Am Brink",
-        "zip": "23564",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 116,
-          "name": "Feste & Märkte"
-        },
-        {
-          "id": 170,
-          "name": "sonstige Feste & Märkte"
-        }
-      ],
-      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
-    },
-    {
-      "id": 216771,
-      "title": "Von Caspar David Friedrich bis Edvard Munch",
-      "description": "Öffentliche Führung im Museum Behnhaus",
-      "start": "2026-12-29T11:00:00",
-      "end": "2026-12-29",
-      "dates": [
-        {
-          "date": "2026-12-29",
-          "startTime": "11:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Königstraße",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 316,
-          "name": "Kurse, Workshops & Vorträge"
-        }
-      ],
-      "url": "https://museum-behnhaus-draegerhaus.de/programm"
-    },
-    {
-      "id": 192292,
-      "title": "Stadtführung: Gänge und Höfe im Seefahrerviertel",
-      "description": "Bummeln Sie mit uns durch die lieblichen Gassen und Höfe und entdecken Sie die versteckten Winkel des Seefahrerviertels.",
-      "start": "2026-12-29T13:30:00",
-      "end": "2026-12-29",
-      "dates": [
-        {
-          "date": "2026-12-29",
-          "startTime": "13:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Markt",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 216774,
-      "title": "Das Holstentor, Lübeck und die Welt - Macht durch Handel",
-      "description": "Öffentliche Führung",
-      "start": "2026-12-29T14:00:00",
-      "end": "2026-12-29",
-      "dates": [
-        {
-          "date": "2026-12-29",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Holstentorplatz",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 316,
-          "name": "Kurse, Workshops & Vorträge"
-        }
-      ],
-      "url": "https://museum-holstentor.de/programm"
     },
     {
       "id": 210077,
@@ -1942,10 +1226,14 @@
       "title": "MS Hanse | Travefahrt von Lübeck nach Travemünde ",
       "description": "Viel zu entdecken! Genieße die Sehenswürdigkeiten entlang der Trave - und dann ab in Lübecks wunderschöne Altstadt! Barrierefrei. • hanseschifffahrt.de",
       "start": "2026-12-30T13:00:00",
-      "end": "2026-12-30",
+      "end": "2027-01-02",
       "dates": [
         {
           "date": "2026-12-30",
+          "startTime": "13:00:00"
+        },
+        {
+          "date": "2027-01-02",
           "startTime": "13:00:00"
         }
       ],
@@ -1968,11 +1256,15 @@
       "title": "Stadtführung: Gänge und Höfe im Handwerkerviertel",
       "description": "Bummeln Sie mit uns durch die lieblichen Gassen und Höfe und entdecken Sie die Arbeitsstätten der alten Handwerker in der Hansestadt.",
       "start": "2026-12-30T13:30:00",
-      "end": "2026-12-30",
+      "end": "2027-01-02",
       "dates": [
         {
           "date": "2026-12-30",
           "startTime": "13:30:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "14:30:00"
         }
       ],
       "location": {
@@ -2072,11 +1364,19 @@
       "title": "Hans im Glück / puppen.etc aus Berlin",
       "description": "Hans im Glück / puppen.etc aus Berlin",
       "start": "2026-12-30T16:00:00",
-      "end": "2026-12-30",
+      "end": "2027-01-03",
       "dates": [
         {
           "date": "2026-12-30",
           "startTime": "16:00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "15:00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "15:00:00"
         }
       ],
       "location": {
@@ -2089,6 +1389,156 @@
         {
           "id": 9,
           "name": "Film / Theater"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 164906,
+      "title": "Lubeca Mystica - Düstere Themenführung",
+      "description": "Entdecken Sie Lübeck bei Nacht und lernen Sie unheimliche Geschichten jenseits von Hanse, Buddenbrooks und den 7 Türmen kennen.",
+      "start": "2026-12-30T20:30:00",
+      "end": "2026-12-30",
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "startTime": "20:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Domkirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 170031,
+      "title": "Wochenmarkt Meesenplatz",
+      "description": "Ihr Einkaufserlebnis unter freiem Himmel.\n \nÖffnungszeiten Wochenmarkt Meesenplatz: montags 07.30-13.00 Uhr und donnerstags 07.30-13.00 Uhr\n\n\nMehr Infos unter: https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html\n",
+      "start": "2026-12-31T07:30:00",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "startTime": "07:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Meesenplatz / Meesenring",
+        "zip": "23566",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 116,
+          "name": "Feste & Märkte"
+        },
+        {
+          "id": 170,
+          "name": "sonstige Feste & Märkte"
+        }
+      ],
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
+    },
+    {
+      "id": 170029,
+      "title": "Wochenmarkt Rathausmarkt",
+      "description": "Ihr Einkaufserlebnis unter freiem Himmel.\n \nÖffnungszeiten Wochenmarkt Rathausmarkt: montags 10.00-19.00 Uhr und donnerstags 10.00-19.00 Uhr\n\nMehr Infos unter: https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html\n",
+      "start": "2026-12-31T10:00:00",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "startTime": "10:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Markt",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 116,
+          "name": "Feste & Märkte"
+        },
+        {
+          "id": 170,
+          "name": "sonstige Feste & Märkte"
+        }
+      ],
+      "url": "https://www.luebeck.de/de/stadtleben/freizeit/wochenmaerkte/index.html"
+    },
+    {
+      "id": 164913,
+      "title": "Stadtführung: Gänge und Höfe im Domviertel",
+      "description": "In den zahlreichen liebevoll restaurierten Gängen können wir das Leben der vergangenen Jahrhunderte wieder erleben.",
+      "start": "2026-12-31T13:30:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "startTime": "13:30:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "14:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Markt",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 222828,
+      "title": "Der Waffeldampfer- Lübecks süße Auszeit auf der Wakenitz",
+      "description": "Lübecks süße Auszeit auf der Wakenitz",
+      "start": "2026-12-31T14:00:00",
+      "end": "2026-12-31",
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "startTime": "16:15:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Falkenstraße",
+        "zip": "23564",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 310,
+          "name": "Kulinarik"
+        },
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
         }
       ],
       "url": null
@@ -2308,6 +1758,40 @@
       "url": null
     },
     {
+      "id": 192277,
+      "title": "Alpaka Wanderungen am Dummersdorfer Ufer",
+      "description": "Mit den Alpakas raus in die Natur! • freitags, samstags und sonntags • naturnah-hof.de",
+      "start": "2027-01-01T09:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "startTime": "09:00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "09:00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "09:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Resebergweg",
+        "zip": "23569",
+        "city": "Kücknitz bei Travemünde"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": "https://www.naturnah-hof.de/"
+    },
+    {
       "id": 227572,
       "title": "Festliches Neujahrskonzert 2027: Zwei Trompeten und Orgel",
       "description": "Festliches Neujahrskonzert 2027: Zwei Trompeten und Orgel",
@@ -2392,6 +1876,460 @@
         }
       ],
       "url": "https://www.muk.de/veranstaltungen-details/philharmonisches-orchester-der-hansestadt-luebeckneujahrskonzert-2"
+    },
+    {
+      "id": 232600,
+      "title": "Neujahrsworkout auf der Obstwiese",
+      "description": "mit Hanse-Obst e.V.",
+      "start": "2027-01-02T10:30:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "10:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Musterbahn",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 51,
+          "name": "Sonstiges"
+        }
+      ],
+      "url": "https://museum-fuer-natur-und-umwelt.de/programm"
+    },
+    {
+      "id": 155820,
+      "title": "Klassische Stadtführung: Die schönsten Sehenswürdigkeiten",
+      "description": "Erkunden Sie mit uns bei der Stadtführung Lübeck die beeindruckende Weltkulturerbe-Altstadt mit Ihren Backsteinbauten und hören Sie Wissenswertes zur glanzvollen Geschichte der Hansestadt.",
+      "start": "2027-01-02T11:00:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "11:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Holstentorplatz",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": "https://k3.de/luebeck/stadtfuehrungen"
+    },
+    {
+      "id": 231523,
+      "title": "Öffentliche  Führung  durch die Dauer- und Sonderausstellung",
+      "description": "Öffentliche  Führung  durch die Dauer- und Sonderausstellung",
+      "start": "2027-01-02T11:00:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "11:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Glockengießerstraße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://grass-haus.de/programm"
+    },
+    {
+      "id": 166005,
+      "title": "Domführung",
+      "description": "Der Dom für alle!\nÖffentliche Dom-Führung.",
+      "start": "2027-01-02T12:00:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "12:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Domkirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": "https://landing.churchdesk.com/e/65237037/mein-schickes-event"
+    },
+    {
+      "id": 231520,
+      "title": "Buddenbrooks-Spaziergang",
+      "description": "Eine literarische Entdeckungsreise durch Lübeck",
+      "start": "2027-01-02T14:00:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Markt",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://buddenbrookhaus.de/programm"
+    },
+    {
+      "id": 231514,
+      "title": "Die Schätze des St. Annen-Museums",
+      "description": "Öffentlicher Rundgang mit wechselnden Schwerpunkten",
+      "start": "2027-01-02T15:00:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "15:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "St. Annen-Straße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://st-annen-museum.de/programm"
+    },
+    {
+      "id": 203031,
+      "title": "Tabaluga und Lilli{{br}}Das drachenstarke Musical für die ganze Familie",
+      "description": "Tabaluga und Lilli{{br}}Das drachenstarke Musical für die ganze Familie",
+      "start": "2027-01-02T17:00:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "17:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Willy-Brandt-Allee",
+        "zip": "23554",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 171,
+          "name": "Familie & Kinder"
+        }
+      ],
+      "url": "https://www.muk.de/veranstaltungen-details/tabaluga-und-lillidas-drachenstarke-musical-fuer-die-ganze-familie"
+    },
+    {
+      "id": 186756,
+      "title": "RUNGHOLTS EHRE / KOBALT Figurentheater Lübeck ",
+      "description": "nach dem Mittelalter-Krimi von Derek Meister \nMord in Lübeck um 1390 - wer verdient am Tod des Fremden? Ratsherr Rungholt ermittelt!",
+      "start": "2027-01-02T19:30:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "19:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Kolk",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 164904,
+      "title": "Mit der Wacht durch die Nacht - Nachtwächterführung",
+      "description": "Lauschen Sie den Geschichten über listige Diebe, unlautere Kaufleute und andere Verbrecher im alten Lübeck!",
+      "start": "2027-01-02T20:30:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "20:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 155821,
+      "title": "Stimmungsvolle Nachtwächterführung durch dunkle Gassen",
+      "description": "Erleben Sie Lübeck mit dem Nachtwächter in der Altstadt.",
+      "start": "2027-01-02T21:00:00",
+      "end": "2027-01-02",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "21:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Holstentorplatz",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": "https://k3.de/luebeck/stadtfuehrungen"
+    },
+    {
+      "id": 196316,
+      "title": "Öffentliche Führung durch die Ausstellung \"Figurentheater - Spiel des Lebens\"",
+      "description": "Was bedeutet Figurentheater eigentlich? Wo beginnt es und wo endet es? Die Führung gibt Einblicke in die neu entstandene Ausstellung.\n",
+      "start": "2027-01-03T11:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "startTime": "11:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Kolk",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 231511,
+      "title": "Von Caspar David Friedrich bis Edvard Munch",
+      "description": "Öffentliche Führung im Museum Behnhaus",
+      "start": "2027-01-03T11:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "startTime": "11:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Königstraße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://museum-behnhaus-draegerhaus.de/programm"
+    },
+    {
+      "id": 221024,
+      "title": "Mini-Rauminstallation für Zuhause",
+      "description": "Workshop \"Meet Art for Kids\"",
+      "start": "2027-01-03T14:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "St. Annen-Straße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 329,
+          "name": "Kurse & Workshops"
+        },
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://kunsthalle-st-annen.de/programm"
+    },
+    {
+      "id": 231508,
+      "title": "Das Holstentor, Lübeck und die Welt - Macht durch Handel",
+      "description": "Öffentliche Führung",
+      "start": "2027-01-03T14:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Holstentorplatz",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://museum-holstentor.de/programm"
+    },
+    {
+      "id": 225130,
+      "title": "Johann Sebastian Bach: »Weihnachts-Oratorium« (Teile I-III)",
+      "description": "Johann Sebastian Bach: »Weihnachts-Oratorium« (Teile I-III)",
+      "start": "2027-01-03T15:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "startTime": "15:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Aegidienkirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 68,
+          "name": "Konzert"
+        }
+      ],
+      "url": "https://landing.churchdesk.com/e/46740709/mein-schickes-event"
+    },
+    {
+      "id": 203032,
+      "title": "Chinesischer Nationalcircus{{br}}ZENsation – Chinas Großmeister der Balance",
+      "description": "Chinesischer Nationalcircus{{br}}ZENsation – Chinas Großmeister der Balance",
+      "start": "2027-01-03T18:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "startTime": "18:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Willy-Brandt-Allee",
+        "zip": "23554",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 194,
+          "name": "Shows & Varieté"
+        },
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        }
+      ],
+      "url": "https://www.muk.de/veranstaltungen-details/chinesischer-nationalcircuszensation-chinas-grossmeister-der-balance"
+    },
+    {
+      "id": 225133,
+      "title": "Johann Sebastian Bach: »Weihnachts-Oratorium« (Teile I-III)",
+      "description": "Johann Sebastian Bach: »Weihnachts-Oratorium« (Teile I-III)",
+      "start": "2027-01-03T18:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "startTime": "18:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Aegidienkirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 68,
+          "name": "Konzert"
+        }
+      ],
+      "url": "https://landing.churchdesk.com/e/67541423/mein-schickes-event"
     }
   ]
 }
