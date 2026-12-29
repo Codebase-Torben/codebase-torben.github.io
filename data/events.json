@@ -1,7 +1,7 @@
 {
   "license": "CC BY",
-  "source": "Open Data Schleswig-Holstein",
-  "generated": "2026-12-29T08:30:26Z",
+  "source": "Open Data Schleswig-Holstein, Veranstaltungen der TA.SH",
+  "generated": "2026-12-29T10:45:41Z",
   "events": [
     {
       "id": 170089,
@@ -182,7 +182,7 @@
       "title": "Figurentheater - Spiel des Lebens",
       "description": "Was bedeutet Figurentheater eigentlich? Wo beginnt es und wo endet es? Die Kunst des Figurentheaters entspringt der menschlichen Lust, Objekten Leben einzuhauchen. ",
       "start": "2026-12-29T10:00:00",
-      "end": "2027-01-03",
+      "end": "2027-01-05",
       "dates": [
         {
           "date": "2026-12-29",
@@ -202,6 +202,10 @@
         },
         {
           "date": "2027-01-03",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2027-01-05",
           "startTime": "10:00:00"
         }
       ],
@@ -2330,6 +2334,272 @@
         }
       ],
       "url": "https://landing.churchdesk.com/e/67541423/mein-schickes-event"
+    },
+    {
+      "id": 203537,
+      "title": "Helme Heine \"Es war einmal...\" Ausstellung",
+      "description": "Mit der Ausstellung \"Helme Heine - Es war einmal ...\" widmet sich das Günter Grass-Haus einem der bedeutendsten Bilderbuchkünstler unserer Zeit einige Werke sind in der Kinder- und Jugendbibliothek der Stadtbibliothek ausgestellt.",
+      "start": "2027-01-04T10:00:00",
+      "end": "2027-01-05",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2027-01-05",
+          "startTime": "10:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Hundestraße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 231709,
+      "title": "Erobere das Holstentor!",
+      "description": "Mitmach-Tour für Familien",
+      "start": "2027-01-04T14:00:00",
+      "end": "2027-01-04",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Holstentorplatz",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://museum-holstentor.de/programm"
+    },
+    {
+      "id": 186808,
+      "title": "Die Bremer Stadtmusikanten / KOBALT Figurentheater Lübeck",
+      "description": "Wenn man alt ist, funktioniert man eben nicht mehr so wie immer ... aber man hat Persönlichkeit und Lebenserfahrung.",
+      "start": "2027-01-04T16:00:00",
+      "end": "2027-01-05",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "startTime": "16:00:00"
+        },
+        {
+          "date": "2027-01-05",
+          "startTime": "16:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Kolk",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 208891,
+      "title": "Senta Berger & Friedrich von Thun{{br}}Loriot: Szenen einer Ehe",
+      "description": "Senta Berger & Friedrich von Thun{{br}}Loriot: Szenen einer Ehe",
+      "start": "2027-01-04T20:00:00",
+      "end": "2027-01-04",
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "startTime": "20:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Willy-Brandt-Allee",
+        "zip": "23554",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 194,
+          "name": "Shows & Varieté"
+        },
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        }
+      ],
+      "url": "https://www.muk.de/veranstaltungen-details/senta-berger-friedrich-von-thunloriot-szenen-einer-ehe"
+    },
+    {
+      "id": 230365,
+      "title": "Ferienangebot: Kristallwerkstatt für Familien | Workshop zur Herstellung von Turmalindünnschliffen",
+      "description": "Alle Plätze sind belegt!",
+      "start": "2027-01-05T10:00:00",
+      "end": "2027-01-05",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "startTime": "10:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Musterbahn",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 329,
+          "name": "Kurse & Workshops"
+        },
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://museum-fuer-natur-und-umwelt.de/programm"
+    },
+    {
+      "id": 229132,
+      "title": "Entspannte Pause",
+      "description": "Entspannte Pause",
+      "start": "2027-01-05T12:00:00",
+      "end": "2027-01-05",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "startTime": "12:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Kolk",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 302,
+          "name": "Ausstellung"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 231505,
+      "title": "Die Schätze des St. Annen-Museums",
+      "description": "Öffentlicher Rundgang mit wechselnden Schwerpunkten",
+      "start": "2027-01-05T14:00:00",
+      "end": "2027-01-05",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "St. Annen-Straße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://st-annen-museum.de/programm"
+    },
+    {
+      "id": 230785,
+      "title": "Ferienangebot: Kristallwerkstatt für Erwachsene | Workshop zur Herstellung von Turmalindünnschliffen",
+      "description": "Alle Plätze sind belegt!",
+      "start": "2027-01-05T14:30:00",
+      "end": "2027-01-05",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "startTime": "14:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Musterbahn",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 329,
+          "name": "Kurse & Workshops"
+        },
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://museum-fuer-natur-und-umwelt.de/programm"
+    },
+    {
+      "id": 210086,
+      "title": "Die Neue Heinz Erhardt Revue{{br}}Patrick L. Schmitz & Ensemble",
+      "description": "Die Neue Heinz Erhardt Revue{{br}}Patrick L. Schmitz & Ensemble",
+      "start": "2027-01-05T19:00:00",
+      "end": "2027-01-05",
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "startTime": "19:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Willy-Brandt-Allee",
+        "zip": "23554",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 194,
+          "name": "Shows & Varieté"
+        },
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        }
+      ],
+      "url": "https://www.muk.de/veranstaltungen-details/die-neue-heinz-erhardt-revuepatrick-l-schmitz-ensemble"
     }
   ]
 }
