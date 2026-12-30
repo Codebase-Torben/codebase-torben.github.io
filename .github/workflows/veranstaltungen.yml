@@ -2,7 +2,7 @@ name: Update events
 
 on:
   schedule:
-    - cron: '47 23 * * *'
+    - cron: '53 1 * * *'
       timezone: "Europe/Berlin"
   workflow_dispatch:
 
