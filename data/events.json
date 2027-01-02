@@ -1,19 +1,15 @@
 {
   "license": "CC BY",
   "source": "Open Data Schleswig-Holstein, Veranstaltungen der TA.SH",
-  "generated": "2027-01-01T07:46:01Z",
+  "generated": "2027-01-02T07:21:34Z",
   "events": [
     {
       "id": 192277,
       "title": "Alpaka Wanderungen am Dummersdorfer Ufer",
       "description": "Mit den Alpakas raus in die Natur! • freitags, samstags und sonntags • naturnah-hof.de",
-      "start": "2027-01-01T09:00:00",
-      "end": "2027-01-08",
+      "start": "2027-01-02T09:00:00",
+      "end": "2027-01-09",
       "dates": [
-        {
-          "date": "2027-01-01",
-          "startTime": "09:00:00"
-        },
         {
           "date": "2027-01-02",
           "startTime": "09:00:00"
@@ -24,6 +20,10 @@
         },
         {
           "date": "2027-01-08",
+          "startTime": "09:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "09:00:00"
         }
       ],
@@ -42,147 +42,11 @@
       "url": "https://www.naturnah-hof.de/"
     },
     {
-      "id": 155171,
-      "title": "Höfe und Gänge Tour: Versteckte Winkel der Altstadt",
-      "description": "Erleben Sie Lübeck von seiner idyllischen Seite und besuchen Sie mit uns die schmalen Gänge und malerischen Höfe, die ruhige Oasen mitten in der Altstadt bilden.",
-      "start": "2027-01-01T14:00:00",
-      "end": "2027-01-08",
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2027-01-02",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2027-01-02",
-          "startTime": "16:00:00"
-        },
-        {
-          "date": "2027-01-03",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2027-01-08",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Burgtorbrücke",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 29,
-          "name": "Ausflüge & Führungen"
-        }
-      ],
-      "url": "https://k3.de/luebeck/stadtfuehrungen"
-    },
-    {
-      "id": 189702,
-      "title": "2. Rockin' Roncalli Weihnachtscircus in Lübeck",
-      "description": "Nach dem erfolgreichen Auftakt kehrt der Rockin' Roncalli Weihnachtscircus nach Lübeck zurück! • 10.12.2026-03.01.2027 • roncalli.de",
-      "start": "2027-01-01T14:00:00",
-      "end": "2027-01-03",
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2027-01-02",
-          "startTime": "14:00:00"
-        },
-        {
-          "date": "2027-01-03",
-          "startTime": "14:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Holstentorplatz",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 195,
-          "name": "Zirkus"
-        },
-        {
-          "id": 7,
-          "name": "Kunst & Kultur"
-        }
-      ],
-      "url": "https://www.roncalli.de/spielorte/weihnachtscircus-luebeck/"
-    },
-    {
-      "id": 227572,
-      "title": "Festliches Neujahrskonzert 2027: Zwei Trompeten und Orgel",
-      "description": "Festliches Neujahrskonzert 2027: Zwei Trompeten und Orgel",
-      "start": "2027-01-01T17:00:00",
-      "end": "2027-01-01",
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "startTime": "17:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Jakobikirchhof",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 68,
-          "name": "Konzert"
-        }
-      ],
-      "url": "https://landing.churchdesk.com/e/46026086/mein-schickes-event"
-    },
-    {
-      "id": 209248,
-      "title": "Neujahrskonzert",
-      "description": "Werk von Ludwig van Beethoven",
-      "start": "2027-01-01T18:00:00",
-      "end": "2027-01-01",
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "startTime": "18:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Willy-Brandt-Allee",
-        "zip": "23554",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 68,
-          "name": "Konzert"
-        },
-        {
-          "id": 187,
-          "name": "Klassik"
-        }
-      ],
-      "url": "https://theaterluebeck.eventim-inhouse.de/webshop/webticket/shop?event=10278"
-    },
-    {
       "id": 196273,
       "title": "Figurentheater - Spiel des Lebens",
       "description": "Was bedeutet Figurentheater eigentlich? Wo beginnt es und wo endet es? Die Kunst des Figurentheaters entspringt der menschlichen Lust, Objekten Leben einzuhauchen. ",
       "start": "2027-01-02T10:00:00",
-      "end": "2027-01-08",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-02",
@@ -207,6 +71,10 @@
         {
           "date": "2027-01-08",
           "startTime": "10:00:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "10:00:00"
         }
       ],
       "location": {
@@ -224,37 +92,11 @@
       "url": null
     },
     {
-      "id": 232600,
-      "title": "Neujahrsworkout auf der Obstwiese",
-      "description": "mit Hanse-Obst e.V.",
-      "start": "2027-01-02T10:30:00",
-      "end": "2027-01-02",
-      "dates": [
-        {
-          "date": "2027-01-02",
-          "startTime": "10:30:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Musterbahn",
-        "zip": "23552",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 51,
-          "name": "Sonstiges"
-        }
-      ],
-      "url": "https://museum-fuer-natur-und-umwelt.de/programm"
-    },
-    {
       "id": 155701,
       "title": " Stadtführung Lübeck - Der Klassiker | 11 Uhr ",
       "description": "Diese Tour führt Sie entlang der bekanntesten Sehenswürdigkeiten der Lübecker Altstadt • luebeck-tourismus.de  ",
       "start": "2027-01-02T11:00:00",
-      "end": "2027-01-08",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-02",
@@ -270,6 +112,10 @@
         },
         {
           "date": "2027-01-08",
+          "startTime": "11:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "11:00:00"
         }
       ],
@@ -292,10 +138,14 @@
       "title": "Klassische Stadtführung: Die schönsten Sehenswürdigkeiten",
       "description": "Erkunden Sie mit uns bei der Stadtführung Lübeck die beeindruckende Weltkulturerbe-Altstadt mit Ihren Backsteinbauten und hören Sie Wissenswertes zur glanzvollen Geschichte der Hansestadt.",
       "start": "2027-01-02T11:00:00",
-      "end": "2027-01-02",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-02",
+          "startTime": "11:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "11:00:00"
         }
       ],
@@ -370,7 +220,7 @@
       "title": "MS Hanse | Travefahrt von Lübeck nach Travemünde ",
       "description": "Viel zu entdecken! Genieße die Sehenswürdigkeiten entlang der Trave - und dann ab in Lübecks wunderschöne Altstadt! Barrierefrei. • hanseschifffahrt.de",
       "start": "2027-01-02T13:00:00",
-      "end": "2027-01-06",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-02",
@@ -378,6 +228,10 @@
         },
         {
           "date": "2027-01-06",
+          "startTime": "13:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "13:00:00"
         }
       ],
@@ -394,6 +248,86 @@
         }
       ],
       "url": "http://www.hanseschifffahrt.de"
+    },
+    {
+      "id": 155171,
+      "title": "Höfe und Gänge Tour: Versteckte Winkel der Altstadt",
+      "description": "Erleben Sie Lübeck von seiner idyllischen Seite und besuchen Sie mit uns die schmalen Gänge und malerischen Höfe, die ruhige Oasen mitten in der Altstadt bilden.",
+      "start": "2027-01-02T14:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "startTime": "16:00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-08",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "16:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Burgtorbrücke",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": "https://k3.de/luebeck/stadtfuehrungen"
+    },
+    {
+      "id": 189702,
+      "title": "2. Rockin' Roncalli Weihnachtscircus in Lübeck",
+      "description": "Nach dem erfolgreichen Auftakt kehrt der Rockin' Roncalli Weihnachtscircus nach Lübeck zurück! • 10.12.2026-03.01.2027 • roncalli.de",
+      "start": "2027-01-02T14:00:00",
+      "end": "2027-01-03",
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "startTime": "14:00:00"
+        },
+        {
+          "date": "2027-01-03",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Holstentorplatz",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 195,
+          "name": "Zirkus"
+        },
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        }
+      ],
+      "url": "https://www.roncalli.de/spielorte/weihnachtscircus-luebeck/"
     },
     {
       "id": 231520,
@@ -426,10 +360,14 @@
       "title": "Stadtführung: Gänge und Höfe im Handwerkerviertel",
       "description": "Bummeln Sie mit uns durch die lieblichen Gassen und Höfe und entdecken Sie die Arbeitsstätten der alten Handwerker in der Hansestadt.",
       "start": "2027-01-02T14:30:00",
-      "end": "2027-01-02",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-02",
+          "startTime": "14:30:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "14:30:00"
         }
       ],
@@ -504,32 +442,6 @@
       "url": "https://st-annen-museum.de/programm"
     },
     {
-      "id": 203031,
-      "title": "Tabaluga und Lilli{{br}}Das drachenstarke Musical für die ganze Familie",
-      "description": "Tabaluga und Lilli{{br}}Das drachenstarke Musical für die ganze Familie",
-      "start": "2027-01-02T17:00:00",
-      "end": "2027-01-02",
-      "dates": [
-        {
-          "date": "2027-01-02",
-          "startTime": "17:00:00"
-        }
-      ],
-      "location": {
-        "name": null,
-        "street": "Willy-Brandt-Allee",
-        "zip": "23554",
-        "city": "Lübeck"
-      },
-      "categories": [
-        {
-          "id": 171,
-          "name": "Familie & Kinder"
-        }
-      ],
-      "url": "https://www.muk.de/veranstaltungen-details/tabaluga-und-lillidas-drachenstarke-musical-fuer-die-ganze-familie"
-    },
-    {
       "id": 186756,
       "title": "RUNGHOLTS EHRE / KOBALT Figurentheater Lübeck ",
       "description": "nach dem Mittelalter-Krimi von Derek Meister \nMord in Lübeck um 1390 - wer verdient am Tod des Fremden? Ratsherr Rungholt ermittelt!",
@@ -590,10 +502,14 @@
       "title": "Stimmungsvolle Nachtwächterführung durch dunkle Gassen",
       "description": "Erleben Sie Lübeck mit dem Nachtwächter in der Altstadt.",
       "start": "2027-01-02T21:00:00",
-      "end": "2027-01-02",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-02",
+          "startTime": "21:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "21:00:00"
         }
       ],
@@ -836,7 +752,7 @@
       "title": "Helme Heine \"Es war einmal...\" Ausstellung",
       "description": "Mit der Ausstellung \"Helme Heine - Es war einmal ...\" widmet sich das Günter Grass-Haus einem der bedeutendsten Bilderbuchkünstler unserer Zeit einige Werke sind in der Kinder- und Jugendbibliothek der Stadtbibliothek ausgestellt.",
       "start": "2027-01-04T10:00:00",
-      "end": "2027-01-08",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-04",
@@ -856,6 +772,10 @@
         },
         {
           "date": "2027-01-08",
+          "startTime": "10:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "10:00:00"
         }
       ],
@@ -1204,10 +1124,14 @@
       "title": "Turm- und Gewölbeführung",
       "description": "Turm- und Gewölbeführung",
       "start": "2027-01-06T15:00:00",
-      "end": "2027-01-06",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-06",
+          "startTime": "15:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "15:00:00"
         }
       ],
@@ -1420,11 +1344,15 @@
       "title": "Lübecker Kindertobetage 2027",
       "description": "Drei Tage voller Action, Hüpfburgen, Walkacts und der mitreissenden Stitch-Live Show bieten strahlende Kinderaugen garantiert.",
       "start": "2027-01-08T15:00:00",
-      "end": "2027-01-08",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-08",
           "startTime": "15:00:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "10:00:00"
         }
       ],
       "location": {
@@ -1498,10 +1426,14 @@
       "title": "Theaterstück \"Zum weiten Feld\"",
       "description": "Eine heruntergekommene Kneipe irgendwo im Nirgendwo. Eine geheimnisvolle Einladung.\n",
       "start": "2027-01-08T19:00:00",
-      "end": "2027-01-08",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-08",
+          "startTime": "19:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "19:00:00"
         }
       ],
@@ -1588,10 +1520,18 @@
       "title": "Herzbeben - Jetzt wird's mal wieder richtig Schlager",
       "description": "Herzbeben - Jetzt wird's mal wieder richtig Schlager",
       "start": "2027-01-08T19:30:00",
-      "end": "2027-01-08",
+      "end": "2027-01-09",
       "dates": [
         {
           "date": "2027-01-08",
+          "startTime": "19:30:00"
+        },
+        {
+          "date": "2027-01-09",
+          "startTime": "16:00:00"
+        },
+        {
+          "date": "2027-01-09",
           "startTime": "19:30:00"
         }
       ],
@@ -1770,6 +1710,484 @@
       "location": {
         "name": null,
         "street": "Markt",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 218574,
+      "title": "Herz an Herz{{br}} Die Hochzeitsmesse",
+      "description": "Herz an Herz{{br}} Die Hochzeitsmesse",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": null
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Willy-Brandt-Allee",
+        "zip": "23554",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 190,
+          "name": "Messe"
+        },
+        {
+          "id": 47,
+          "name": "Messen, Tagungen & Kongresse"
+        },
+        {
+          "id": 192,
+          "name": "Verbrauchermesse"
+        }
+      ],
+      "url": "https://www.muk.de/veranstaltungen-details/herz-an-herz-die-hochzeitsmesse"
+    },
+    {
+      "id": 180425,
+      "title": "Turm- und Gewölbeführung Express",
+      "description": "Turm- und Gewölbeführung Express",
+      "start": "2027-01-09T11:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "11:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Marienkirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 29,
+          "name": "Ausflüge & Führungen"
+        }
+      ],
+      "url": "https://landing.churchdesk.com/e/69793815/mein-schickes-event"
+    },
+    {
+      "id": 218619,
+      "title": "Hochzeitsmesse Herz an Herz Lübeck 2027",
+      "description": "Die Hochzeitsmesse Herz an Herz findet vom 09.-10.01.2027 zum 28. Mal in der Musik- und Kongresshalle Lübeck statt. Catwalk und Live-Musik auf der Showbühne",
+      "start": "2027-01-09T11:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "11:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Willy-Brandt-Allee",
+        "zip": "23554",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 5,
+          "name": "Kulinarisch"
+        },
+        {
+          "id": 8,
+          "name": "Musikveranstaltungen"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 233054,
+      "title": "Zwischen spiritueller Welt und Naturkunde",
+      "description": "Eine Tastführung für blinde und sehbehinderte Menschen",
+      "start": "2027-01-09T11:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "11:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Musterbahn",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://museum-fuer-natur-und-umwelt.de/programm"
+    },
+    {
+      "id": 231517,
+      "title": "Buddenbrooks-Spaziergang",
+      "description": "Eine literarische Entdeckungsreise durch Lübeck",
+      "start": "2027-01-09T14:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Markt",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "http://buddenbrookhaus.de"
+    },
+    {
+      "id": 232603,
+      "title": "Bratäpfel im Schnee",
+      "description": "mit Hanse-Obst e.V.",
+      "start": "2027-01-09T14:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "14:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Musterbahn",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 51,
+          "name": "Sonstiges"
+        }
+      ],
+      "url": "https://museum-fuer-natur-und-umwelt.de/programm"
+    },
+    {
+      "id": 195783,
+      "title": "Du hast angefangen! Nein, Du! / puppen.etc aus Berlin",
+      "description": "Tischtheater-Inszenierung nach David McKee",
+      "start": "2027-01-09T15:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "15:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Kolk",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 231502,
+      "title": "Die Schätze des St. Annen-Museums",
+      "description": "Öffentlicher Rundgang mit wechselnden Schwerpunkten",
+      "start": "2027-01-09T15:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "15:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "St. Annen-Straße",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 316,
+          "name": "Kurse, Workshops & Vorträge"
+        }
+      ],
+      "url": "https://st-annen-museum.de/programm"
+    },
+    {
+      "id": 211371,
+      "title": "Rumpelstilzchen - Lockruf des Goldes",
+      "description": "Großes farbenprächtiges Märchen\nfrei nach den Brüdern Grimm\nfür Menschen ab 6 Jahren\n(Spieldauer: ca. 90 Minuten, incl. Pause)",
+      "start": "2027-01-09T16:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "16:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Warthestraße",
+        "zip": "23554",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 229048,
+      "title": "Possehl-Musikpreis-Konzert 2027",
+      "description": "mit den Preisträger:innen des 63. Possehl-Musikwettbewerbs 2026: Ping-Jui Chen (1. Preis, Schlagzeug, \nKlasse von Prof. Johannes Fischer), dem Triton Quartett und dem Simma Quartett (2. Preis, alle Klasse Prof. Heime Müller) \nsowie mit Ayumi Tsuji (3. Preis, Violine, Klasse Prof. Daniel Sepec).",
+      "start": "2027-01-09T18:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "18:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "An der Obertrave",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 68,
+          "name": "Konzert"
+        }
+      ],
+      "url": "http://www.mh-luebeck.de"
+    },
+    {
+      "id": 214266,
+      "title": "»Herr, auf dich traue ich.« Psalmvertonungen und Orgelwerke",
+      "description": "»Herr, auf dich traue ich.« Psalmvertonungen und Orgelwerke",
+      "start": "2027-01-09T19:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "19:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Jakobikirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 68,
+          "name": "Konzert"
+        }
+      ],
+      "url": "https://landing.churchdesk.com/e/41161965/mein-schickes-event"
+    },
+    {
+      "id": 216537,
+      "title": "GENIE AUS DEM NORDEN – D. Buxtehude II",
+      "description": "GENIE AUS DEM NORDEN – D. Buxtehude II",
+      "start": "2027-01-09T19:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "19:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Jakobikirchhof",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 68,
+          "name": "Konzert"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 209301,
+      "title": "The Black Rider The Casting of the Magic Bullets",
+      "description": "Original Orchestration von Greg Cohen und Tom Waits\nDramaturgie von Wolfgang Wiens\n\nRegie der Originalproduktion von Robert Wilson · Musik von Tom Waits · Liedtexte von Tom Waits und Kathleen Brennan · Buch von William S. Burroughs\n\nDie Liedtexte in »The Black Rider« sind in englischer Sprache und dürfen vom Theater nicht ins Deutsche übersetzt oder übertitelt werden.",
+      "start": "2027-01-09T19:30:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "19:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Beckergrube",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": "https://theaterluebeck.eventim-inhouse.de/webshop/webticket/shop?event=10104"
+    },
+    {
+      "id": 209282,
+      "title": "Name: Sophie Scholl",
+      "description": "Übernahme einer Inszenierung vom überzwerg - Theater am Kästnerplatz, Saarbrücken\n\nvon Rike Reiniger\n\nAb der 10. Klasse",
+      "start": "2027-01-09T20:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "20:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Beckergrube",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": "https://theaterluebeck.eventim-inhouse.de/webshop/webticket/shop?event=10381"
+    },
+    {
+      "id": 209296,
+      "title": "The Last Five Years",
+      "description": "Deutsche Übersetzung von Wolfgang Adenberg\n\nBuch, Musik und Songtexte von Jason Robert Brown",
+      "start": "2027-01-09T20:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "20:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Beckergrube",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": "https://www.theaterluebeck.de/produktionen/the-last-five-years_2026-27.html"
+    },
+    {
+      "id": 209300,
+      "title": "Birthday Candles",
+      "description": "Deutsch von Barbara Christ\n\nvon Noah Haidle",
+      "start": "2027-01-09T20:00:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "20:00:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Beckergrube",
+        "zip": "23552",
+        "city": "Lübeck"
+      },
+      "categories": [
+        {
+          "id": 7,
+          "name": "Kunst & Kultur"
+        },
+        {
+          "id": 91,
+          "name": "Theater"
+        }
+      ],
+      "url": "https://www.theaterluebeck.de/produktionen/birthday-candles_2026-27.html"
+    },
+    {
+      "id": 164906,
+      "title": "Lubeca Mystica - Düstere Themenführung",
+      "description": "Entdecken Sie Lübeck bei Nacht und lernen Sie unheimliche Geschichten jenseits von Hanse, Buddenbrooks und den 7 Türmen kennen.",
+      "start": "2027-01-09T20:30:00",
+      "end": "2027-01-09",
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "startTime": "20:30:00"
+        }
+      ],
+      "location": {
+        "name": null,
+        "street": "Domkirchhof",
         "zip": "23552",
         "city": "Lübeck"
       },
